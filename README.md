@@ -140,6 +140,17 @@ checks that fallback works, and govulncheck gates every build.
 are **unit-tested with promtool**, and CI runs them live against the llm-gateway image. Example
 SLOs cover llm-gateway and the mlops-platform scoring API, using their real metrics.
 
+### [🚢 gitops-argocd-fleet](https://github.com/MuhFawad1/gitops-argocd-fleet)
+[![CI](https://github.com/MuhFawad1/gitops-argocd-fleet/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/gitops-argocd-fleet/actions/workflows/ci.yml)
+[![End-to-end](https://github.com/MuhFawad1/gitops-argocd-fleet/actions/workflows/e2e.yml/badge.svg)](https://github.com/MuhFawad1/gitops-argocd-fleet/actions/workflows/e2e.yml)
+
+An **Argo CD fleet for EKS, AKS and GKE**. A cluster joins by registering one labelled Secret;
+**label-driven ApplicationSets** install the platform, and cloud differences live only in values
+files (EKS Pod Identity, Entra Workload ID, GKE Workload Identity). **Kyverno CEL policies** admit
+only images signed by this account's release workflows, and llm-gateway ships by **canary gated
+on Prometheus analysis**. CI brings the whole fleet up on kind and checks every app is Synced and
+Healthy.
+
 ---
 
 ## ⚡ Recent activity

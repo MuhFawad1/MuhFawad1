@@ -23,6 +23,9 @@ done it on GCP, AWS, Azure and on-premises, under SOX, GLBA, FFIEC, SOC 2 and PC
 
 ### Open source
 
+My production work lives in private employer and client repositories. These public projects
+rebuild the same patterns in the open.
+
 **[mlops-platform](https://github.com/MuhFawad1/mlops-platform)**: a production-shaped MLOps
 platform for a regulated use case. Continuous training, a champion/challenger quality gate,
 human-approved promotion with an audit trail, and drift monitoring that triggers retraining.
@@ -48,5 +51,6 @@ Bedrock, Vertex AI) and Azure OpenAI or any OpenAI-compatible endpoint.
 
 **Certifications** (architect level on all three major clouds): AWS Solutions Architect – Professional ·
 Google Cloud Professional Cloud Architect · Azure Solutions Architect Expert (AZ-305) ·
-DevOps Engineer Expert (AZ-400) · Azure Administrator Associate (AZ-104) ·
-Google Cloud Professional Cloud Network Engineer · CKA
+DevOps Engineer Expert (AZ-400) · Azure AI Engineer Associate (AI-102) ·
+Azure Network Engineer Associate (AZ-700) · Azure Administrator Associate (AZ-104) ·
+Google Cloud Professional Cloud Network Engineer · CKA · HashiCorp Terraform Associate

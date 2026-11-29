@@ -28,6 +28,13 @@ platform for a regulated use case. Continuous training, a champion/challenger qu
 human-approved promotion with an audit trail, and drift monitoring that triggers retraining.
 One set of manifests deploys to EKS, AKS and GKE.
 
+**[agent-eval-harness](https://github.com/MuhFawad1/agent-eval-harness)**: regression tests for
+AI agents, run as a reusable GitHub Action. YAML scenarios assert which tools an agent must and
+must not call, with approval-before-payment, prompt-injection and card-data checks and
+LLM-as-judge rubrics. In CI the reference agent passes 9/9 scenarios, and a deliberately unsafe
+agent is blocked on 7/9, including all four critical safety checks. Works with Claude (API,
+Bedrock, Vertex AI) and Azure OpenAI or any OpenAI-compatible endpoint.
+
 ### What I work with
 
 - **ML & LLM platforms:** Kubeflow · MLflow · vLLM · KServe · Triton · Ray · FastAPI

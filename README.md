@@ -151,6 +151,15 @@ only images signed by this account's release workflows, and llm-gateway ships by
 on Prometheus analysis**. CI brings the whole fleet up on kind and checks every app is Synced and
 Healthy.
 
+### [🏗️ terraform-multicloud-modules](https://github.com/MuhFawad1/terraform-multicloud-modules)
+[![CI](https://github.com/MuhFawad1/terraform-multicloud-modules/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/terraform-multicloud-modules/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/MuhFawad1/terraform-multicloud-modules)](https://github.com/MuhFawad1/terraform-multicloud-modules/releases)
+
+The **same secure Kubernetes platform on EKS, AKS and GKE** behind one module contract: private
+clusters, a **workload identity for each workload**, **keyless GitHub OIDC** for CI, and Argo CD
+fleet registration. No static credentials anywhere. CI runs `terraform test` with mocked
+providers, tflint and **Trivy**, all without cloud credentials.
+
 ---
 
 ## ⚡ Recent activity

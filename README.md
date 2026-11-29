@@ -42,7 +42,7 @@ Bedrock, Vertex AI) and Azure OpenAI or any OpenAI-compatible endpoint.
 - **LLMOps:** Langfuse · LangSmith · LLM evals in CI · guardrails · prompt-injection testing
 - **Platform:** Kubernetes · Helm · Istio · Terraform · Argo CD · GitHub Actions · Harness
 - **Clouds:** GCP · AWS · Azure · on-premises and hybrid
-- **Observability & SRE:** OpenTelemetry · Prometheus · Grafana · Dynatrace · Datadog
+- **Observability & SRE:** OpenTelemetry · Prometheus · Grafana · ELK stack · Dynatrace · Datadog
 - **Data:** Databricks · Spark · Kafka · dbt
 - **Languages:** Python · Go · SQL · Bash
 

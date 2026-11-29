@@ -197,9 +197,9 @@ SLOs cover llm-gateway and the mlops-platform scoring API, using their real metr
 
 ## 🏅 Certifications
 
-**12 active · architect level on AWS, Google Cloud and Azure**
+**6 verified · architect level on AWS, Google Cloud and Azure**
 
-<sub>Click a badge to verify it on Credly.</sub>
+<sub>Click a badge to verify it on Credly. Microsoft certifications are verified on Microsoft Learn.</sub>
 
 <p>
   <a href="https://www.credly.com/badges/0d91ac94-c2b8-457f-bb00-951dddf39c48/public_url" title="Verify on Credly"><img src="assets/badges/aws-solutions-architect-professional.png" alt="AWS Certified Solutions Architect – Professional" height="96" /></a>&nbsp;
@@ -209,20 +209,13 @@ SLOs cover llm-gateway and the mlops-platform scoring API, using their real metr
 </p>
 
 ![AWS Solutions Architect Professional](https://img.shields.io/badge/AWS-Solutions%20Architect%20Professional-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-![AWS DevOps Engineer Professional](https://img.shields.io/badge/AWS-DevOps%20Engineer%20Professional-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 
 ![GCP Professional Cloud Architect](https://img.shields.io/badge/Google%20Cloud-Professional%20Cloud%20Architect-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![GCP Professional Cloud Security Engineer](https://img.shields.io/badge/Google%20Cloud-Professional%20Cloud%20Security%20Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![GCP Professional Cloud Network Engineer](https://img.shields.io/badge/Google%20Cloud-Professional%20Cloud%20Network%20Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-![AZ-305](https://img.shields.io/badge/Azure-Solutions%20Architect%20Expert%20(AZ--305)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+[![AZ-305](https://img.shields.io/badge/Azure-Solutions%20Architect%20Expert%20(AZ--305)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/MuhammadFawad-8820/88EB706E72C6B9DD?sharingId=39D72CE8F826B699)
 ![AZ-400](https://img.shields.io/badge/Azure-DevOps%20Engineer%20Expert%20(AZ--400)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![AI-102](https://img.shields.io/badge/Azure-AI%20Engineer%20Associate%20(AI--102)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![AZ-700](https://img.shields.io/badge/Azure-Network%20Engineer%20Associate%20(AZ--700)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![AZ-104](https://img.shields.io/badge/Azure-Administrator%20Associate%20(AZ--104)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-
-![CKA](https://img.shields.io/badge/CNCF-Certified%20Kubernetes%20Administrator-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform Associate](https://img.shields.io/badge/HashiCorp-Terraform%20Associate-844FBA?style=flat-square&logo=terraform&logoColor=white)
 
 ---
 

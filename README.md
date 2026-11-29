@@ -112,6 +112,14 @@ limits and **token budgets**, **PII redaction** before prompts leave the network
 cost metrics. One Helm chart deploys it to **EKS, AKS or GKE**. CI starts the signed image and
 checks that fallback works, and govulncheck gates every build.
 
+### [📟 monitoring-observability-stack](https://github.com/MuhFawad1/monitoring-observability-stack)
+[![CI](https://github.com/MuhFawad1/monitoring-observability-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/monitoring-observability-stack/actions/workflows/ci.yml)
+
+**SLOs as code.** YAML specs generate Prometheus recording rules, error-budget metrics,
+**multi-window, multi-burn-rate alerts** (page and ticket) and Grafana dashboards. The alerts
+are **unit-tested with promtool**, and CI runs them live against the llm-gateway image. Example
+SLOs cover llm-gateway and the mlops-platform scoring API, using their real metrics.
+
 ---
 
 ## 🧩 Tech stack

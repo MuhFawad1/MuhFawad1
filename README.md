@@ -225,12 +225,16 @@ SLOs cover llm-gateway and the mlops-platform scoring API, using their real metr
 
 <sub>Click a badge to verify it on Credly or Microsoft Learn.</sub>
 
-<p>
-  <a href="https://www.credly.com/badges/0d91ac94-c2b8-457f-bb00-951dddf39c48/public_url" title="Verify on Credly"><img src="assets/badges/aws-solutions-architect-professional.png" alt="AWS Certified Solutions Architect – Professional" height="96" /></a>&nbsp;
-  <a href="https://www.credly.com/badges/c5088d11-7f91-416f-9a77-a94f7feeffa0/public_url" title="Verify on Credly"><img src="assets/badges/gcp-professional-cloud-architect.png" alt="Google Cloud Certified Professional Cloud Architect" height="96" /></a>&nbsp;
-  <a href="https://www.credly.com/badges/b9aacf79-9525-4599-8b1b-55effc5eaeec/public_url" title="Verify on Credly"><img src="assets/badges/gcp-professional-cloud-network-engineer.png" alt="Google Cloud Certified Professional Cloud Network Engineer" height="96" /></a>&nbsp;
-  <a href="https://learn.microsoft.com/api/credentials/share/en-us/MuhammadFawad-8820/1A114CC9CFEA5527?sharingId=39D72CE8F826B699" title="Verify on Microsoft Learn"><img src="assets/badges/microsoft-certified-expert.svg" alt="Microsoft Certified: DevOps Engineer Expert (AZ-400)" height="96" /></a>&nbsp;
-</p>
+<table>
+  <tr>
+    <td align="center"><a href="https://www.credly.com/badges/0d91ac94-c2b8-457f-bb00-951dddf39c48/public_url" title="Verify on Credly"><img src="assets/badges/aws-solutions-architect-professional.png" alt="AWS Certified Solutions Architect – Professional" height="88" /></a><br /><sub>AWS SA Pro</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/c5088d11-7f91-416f-9a77-a94f7feeffa0/public_url" title="Verify on Credly"><img src="assets/badges/gcp-professional-cloud-architect.png" alt="Google Cloud Professional Cloud Architect" height="88" /></a><br /><sub>GCP Architect</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/b9aacf79-9525-4599-8b1b-55effc5eaeec/public_url" title="Verify on Credly"><img src="assets/badges/gcp-professional-cloud-network-engineer.png" alt="Google Cloud Professional Cloud Network Engineer" height="88" /></a><br /><sub>GCP Network</sub></td>
+    <td align="center"><a href="https://learn.microsoft.com/api/credentials/share/en-us/MuhammadFawad-8820/88EB706E72C6B9DD?sharingId=39D72CE8F826B699" title="Verify on Microsoft Learn"><img src="assets/badges/microsoft-certified-expert.svg" alt="Microsoft Certified: Azure Solutions Architect Expert (AZ-305)" height="88" /></a><br /><sub>AZ-305 Expert</sub></td>
+    <td align="center"><a href="https://learn.microsoft.com/api/credentials/share/en-us/MuhammadFawad-8820/1A114CC9CFEA5527?sharingId=39D72CE8F826B699" title="Verify on Microsoft Learn"><img src="assets/badges/microsoft-certified-expert.svg" alt="Microsoft Certified: DevOps Engineer Expert (AZ-400)" height="88" /></a><br /><sub>AZ-400 Expert</sub></td>
+    <td align="center"><a href="https://learn.microsoft.com/api/credentials/share/en-us/MuhammadFawad-8820/B4F9250313E170AB?sharingId=39D72CE8F826B699" title="Verify on Microsoft Learn"><img src="assets/badges/microsoft-certified-associate.svg" alt="Microsoft Certified: Azure Administrator Associate (AZ-104)" height="88" /></a><br /><sub>AZ-104 Associate</sub></td>
+  </tr>
+</table>
 
 ![AWS Solutions Architect Professional](https://img.shields.io/badge/AWS-Solutions%20Architect%20Professional-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 

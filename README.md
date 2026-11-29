@@ -102,12 +102,23 @@ card-data checks and LLM-as-judge rubrics. In CI the reference agent passes **9/
 and a deliberately unsafe agent is blocked on **7/9**, including all four critical safety checks.
 Works with Claude (API, Bedrock, Vertex AI) and Azure OpenAI or any OpenAI-compatible endpoint.
 
+### [🔀 llm-gateway](https://github.com/MuhFawad1/llm-gateway)
+[![CI](https://github.com/MuhFawad1/llm-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/llm-gateway/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/MuhFawad1/llm-gateway)](https://github.com/MuhFawad1/llm-gateway/releases)
+
+An **OpenAI-compatible LLM gateway in Go**. One endpoint in front of Claude (Claude API, Bedrock,
+Vertex AI), Azure OpenAI and vLLM, with **cross-cloud fallback**, circuit breakers, per-team rate
+limits and **token budgets**, **PII redaction** before prompts leave the network, and Prometheus
+cost metrics. One Helm chart deploys it to **EKS, AKS or GKE**. CI starts the signed image and
+checks that fallback works, and govulncheck gates every build.
+
 ---
 
 ## 🧩 Tech stack
 
 ### 🤖 AI, ML & LLMOps
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge)
 ![KServe](https://img.shields.io/badge/KServe-2F6FD8?style=for-the-badge)
 ![Triton](https://img.shields.io/badge/Triton-76B900?style=for-the-badge&logo=nvidia&logoColor=white)

@@ -49,8 +49,9 @@ Bedrock, Vertex AI) and Azure OpenAI or any OpenAI-compatible endpoint.
 - **Data:** Databricks · Spark · Kafka · dbt
 - **Languages:** Python · Go · SQL · Bash
 
-**Certifications** (architect level on all three major clouds): AWS Solutions Architect – Professional ·
-Google Cloud Professional Cloud Architect · Azure Solutions Architect Expert (AZ-305) ·
-DevOps Engineer Expert (AZ-400) · Azure AI Engineer Associate (AI-102) ·
-Azure Network Engineer Associate (AZ-700) · Azure Administrator Associate (AZ-104) ·
-Google Cloud Professional Cloud Network Engineer · CKA · HashiCorp Terraform Associate
+**Certifications** (12 active · architect level on AWS, Google Cloud and Azure)
+
+- **AWS:** Solutions Architect – Professional · DevOps Engineer – Professional
+- **Google Cloud:** Professional Cloud Architect · Professional Cloud Security Engineer · Professional Cloud Network Engineer
+- **Microsoft Azure:** Solutions Architect Expert (AZ-305) · DevOps Engineer Expert (AZ-400) · AI Engineer Associate (AI-102) · Network Engineer Associate (AZ-700) · Administrator Associate (AZ-104)
+- **Kubernetes & IaC:** CKA · HashiCorp Terraform Associate

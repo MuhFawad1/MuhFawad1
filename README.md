@@ -1,24 +1,26 @@
 # 👋 Hi, I'm Muhammad Fawad
 
 <p align="center">
-  <img src="banner.svg" alt="Muhammad Fawad: Senior Cloud & AI Engineer. MLOps, LLMOps, AI agents, Kubernetes, Terraform, GCP, AWS, Azure" width="100%" />
+  <img src="banner.svg" alt="Muhammad Fawad: Senior Cloud & AI Engineer. MLOps, LLMOps, AI agents, platform engineering, FinOps, SRE, Kubernetes, Terraform, GCP, AWS, Azure" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://muhfawad1.github.io"><img src="https://img.shields.io/badge/Website-muhfawad1.github.io-17365d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/muhfawad1"><img src="https://img.shields.io/badge/LinkedIn-muhfawad1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:muhfawad17@gmail.com"><img src="https://img.shields.io/badge/Email-muhfawad17%40gmail.com-1890a8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://muhfawad1.github.io"><img src="assets/btn-website.svg" alt="Website: muhfawad1.github.io" height="54" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/muhfawad1"><img src="assets/btn-linkedin.svg" alt="LinkedIn: in/muhfawad1" height="54" /></a>&nbsp;
+  <a href="mailto:muhfawad17@gmail.com"><img src="assets/btn-email.svg" alt="Email: muhfawad17@gmail.com" height="54" /></a>
 </p>
 
-## 🏦 I take ML models and AI agents to production in banking and payments
+## 🚀 I build cloud and AI platforms that are reliable, secure and cost-efficient
 
-**11+ years** in DevOps, MLOps, cloud and SRE across **GCP, AWS, Azure and on-premises**, under
-**SOX, GLBA, FFIEC, SOC 2 and PCI DSS** controls. I build governed release paths for data
-science teams, LLM serving on GPU Kubernetes, and RAG and AI agents with guardrails, plus the
-Terraform, CI/CD and SRE work underneath. I've also been technical lead for an MLOps group and
-mentored engineers along the way.
+**11+ years** in DevOps, MLOps, platform engineering and SRE across **GCP, AWS, Azure and
+on-premises**. I take ML models and AI agents to production: governed release paths for data
+science teams, LLM serving on GPU Kubernetes, and RAG and AI agents with guardrails. I treat
+**cloud cost as an engineering metric**, so FinOps, GPU right-sizing and model routing are part
+of the design, not an afterthought. Most recently I've done this in banking and payments, where
+every release has to pass **SOX, GLBA, FFIEC, SOC 2 and PCI DSS** controls. I've also been
+technical lead for an MLOps group and mentored engineers along the way.
 
-> **Focus:** AI agents & MCP · LLMOps & evals · LLM serving (vLLM, KServe, Triton) · MLOps platforms · Kubernetes · Terraform · multi-cloud
+> **Focus:** AI agents & MCP · LLMOps & evals · LLM serving (vLLM, KServe, Triton) · MLOps platforms · Platform engineering · FinOps & GPU cost · SRE & SLOs · DevSecOps · multi-cloud
 
 ---
 
@@ -67,11 +69,29 @@ mentored engineers along the way.
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>☁️ Cloud platforms & SRE</h3>
+      <h3>🏗️ Platform engineering & SRE</h3>
       <ul>
-        <li>Terraform landing zones and reusable modules under one security baseline.</li>
-        <li>GitOps delivery with Argo CD, signed images and SBOMs.</li>
-        <li>Zero-trust policies, SLOs and error budgets, and FinOps.</li>
+        <li>A platform for 176 applications across cloud and on-premises, running at 99.99% uptime.</li>
+        <li>Terraform landing zones and reusable modules that cut new-environment setup time by 50%.</li>
+        <li>SLOs, error budgets and 50+ runbooks (MTTR down 40%), and zero-downtime migration of 50+ services to Kubernetes.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💰 FinOps & GPU cost</h3>
+      <ul>
+        <li>About $2M a year (35%) cut from cloud spend through FinOps programs and GPU right-sizing.</li>
+        <li>Spot capacity and scale-to-zero schedules for GPU training, cutting training spend by 40%.</li>
+        <li>Model routing and per-team token budgets that cut LLM cost per request by 45%.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ DevSecOps & supply chain</h3>
+      <ul>
+        <li>Security gates in every pipeline that block 95%+ of high-severity vulnerabilities before production.</li>
+        <li>Signed images, SBOMs and policy-as-code admission (OPA/Gatekeeper), with GitOps delivery through Argo CD.</li>
+        <li>Model documentation that model-risk reviewers sign off on before release.</li>
       </ul>
     </td>
   </tr>

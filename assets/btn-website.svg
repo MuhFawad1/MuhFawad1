@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="54" viewBox="0 0 236 54" role="img" aria-label="Website: muhfawad1.github.io">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17365d"/><stop offset="1" stop-color="#1890a8"/></linearGradient>
+    <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.32"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="234" height="52" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="236" height="54" fill="url(#g)"/>
+    <rect x="-90" y="-10" width="56" height="74" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-90;330;330" keyTimes="0;0.45;1" dur="3.6s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1.5" y="1.5" width="233" height="51" rx="25.5" fill="none" stroke="#9be7ff" stroke-opacity="0.55"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.8"><circle cx="34" cy="26" r="10"/><ellipse cx="34" cy="26" rx="4.5" ry="10"/><path d="M24 26H44M26 20.5H42M26 31.5H42"/></g>
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="56" y="25" font-size="16" font-weight="700" fill="#ffffff">Website</text>
+    <text x="56" y="41" font-size="11.5" fill="#d6f3fb">muhfawad1.github.io</text>
+  </g>
+</svg>

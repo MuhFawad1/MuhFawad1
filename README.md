@@ -142,6 +142,20 @@ SLOs cover llm-gateway and the mlops-platform scoring API, using their real metr
 
 ---
 
+## ⚡ Recent activity
+
+<!--START_SECTION:activity-->
+1. 🎉 Merged [MuhFawad1/llm-gateway#9](https://github.com/MuhFawad1/llm-gateway/pull/9): Add per-team request size and max_tokens limits
+2. 🎉 Merged [MuhFawad1/llm-gateway#8](https://github.com/MuhFawad1/llm-gateway/pull/8): Keep serving for a few seconds after termination starts
+3. 🎉 Merged [MuhFawad1/llm-gateway#7](https://github.com/MuhFawad1/llm-gateway/pull/7): Give each gateway config its own immutable ConfigMap
+4. 🎉 Merged [MuhFawad1/agent-eval-harness#10](https://github.com/MuhFawad1/agent-eval-harness/pull/10): Report pass^k next to pass rate, with an optional suite gate
+5. 🚀 Released [MuhFawad1/monitoring-observability-stack v0.1.0](https://github.com/MuhFawad1/monitoring-observability-stack/releases/tag/v0.1.0)
+6. 🎉 Merged [MuhFawad1/monitoring-observability-stack#1](https://github.com/MuhFawad1/monitoring-observability-stack/pull/1): Turn the repo into SLOs as code
+7. 💬 Commented on [external-secrets/external-secrets#7367](https://github.com/external-secrets/external-secrets/issues/7367): Cert Controller writes Errors into GCP Error Reporting
+<!--END_SECTION:activity-->
+
+---
+
 ## 🧩 Tech stack
 
 ### 🤖 AI, ML & LLMOps

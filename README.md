@@ -199,6 +199,13 @@ SLOs cover llm-gateway and the mlops-platform scoring API, using their real metr
 
 **12 active · architect level on AWS, Google Cloud and Azure**
 
+<p>
+  <img src="assets/badges/aws-solutions-architect-professional.png" alt="AWS Certified Solutions Architect – Professional" height="96" />&nbsp;
+  <img src="assets/badges/gcp-professional-cloud-architect.png" alt="Google Cloud Certified Professional Cloud Architect" height="96" />&nbsp;
+  <img src="assets/badges/gcp-professional-cloud-network-engineer.png" alt="Google Cloud Certified Professional Cloud Network Engineer" height="96" />&nbsp;
+  <img src="assets/badges/microsoft-az-400.png" alt="Microsoft Certification Exam AZ-400" height="96" />&nbsp;
+</p>
+
 ![AWS Solutions Architect Professional](https://img.shields.io/badge/AWS-Solutions%20Architect%20Professional-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![AWS DevOps Engineer Professional](https://img.shields.io/badge/AWS-DevOps%20Engineer%20Professional-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 

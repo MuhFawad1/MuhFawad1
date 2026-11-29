@@ -215,7 +215,7 @@ SLOs cover llm-gateway and the mlops-platform scoring API, using their real metr
 
 [![AZ-305](https://img.shields.io/badge/Azure-Solutions%20Architect%20Expert%20(AZ--305)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/MuhammadFawad-8820/88EB706E72C6B9DD?sharingId=39D72CE8F826B699)
 [![AZ-400](https://img.shields.io/badge/Azure-DevOps%20Engineer%20Expert%20(AZ--400)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/MuhammadFawad-8820/1A114CC9CFEA5527?sharingId=39D72CE8F826B699)
-![AZ-104](https://img.shields.io/badge/Azure-Administrator%20Associate%20(AZ--104)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+[![AZ-104](https://img.shields.io/badge/Azure-Administrator%20Associate%20(AZ--104)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/MuhammadFawad-8820/B4F9250313E170AB?sharingId=39D72CE8F826B699)
 
 ---
 

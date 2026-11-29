@@ -199,11 +199,13 @@ SLOs cover llm-gateway and the mlops-platform scoring API, using their real metr
 
 **12 active · architect level on AWS, Google Cloud and Azure**
 
+<sub>Click a badge to verify it on Credly.</sub>
+
 <p>
-  <img src="assets/badges/aws-solutions-architect-professional.png" alt="AWS Certified Solutions Architect – Professional" height="96" />&nbsp;
-  <img src="assets/badges/gcp-professional-cloud-architect.png" alt="Google Cloud Certified Professional Cloud Architect" height="96" />&nbsp;
-  <img src="assets/badges/gcp-professional-cloud-network-engineer.png" alt="Google Cloud Certified Professional Cloud Network Engineer" height="96" />&nbsp;
-  <img src="assets/badges/microsoft-az-400.png" alt="Microsoft Certification Exam AZ-400" height="96" />&nbsp;
+  <a href="https://www.credly.com/badges/0d91ac94-c2b8-457f-bb00-951dddf39c48/public_url" title="Verify on Credly"><img src="assets/badges/aws-solutions-architect-professional.png" alt="AWS Certified Solutions Architect – Professional" height="96" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/c5088d11-7f91-416f-9a77-a94f7feeffa0/public_url" title="Verify on Credly"><img src="assets/badges/gcp-professional-cloud-architect.png" alt="Google Cloud Certified Professional Cloud Architect" height="96" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/b9aacf79-9525-4599-8b1b-55effc5eaeec/public_url" title="Verify on Credly"><img src="assets/badges/gcp-professional-cloud-network-engineer.png" alt="Google Cloud Certified Professional Cloud Network Engineer" height="96" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/f3a25e85-5e59-4f52-9247-b4985a43b621/public_url" title="Verify on Credly"><img src="assets/badges/microsoft-az-400.png" alt="Microsoft Certification Exam AZ-400" height="96" /></a>&nbsp;
 </p>
 
 ![AWS Solutions Architect Professional](https://img.shields.io/badge/AWS-Solutions%20Architect%20Professional-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)

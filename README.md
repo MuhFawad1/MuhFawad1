@@ -160,6 +160,14 @@ clusters, a **workload identity for each workload**, **keyless GitHub OIDC** for
 fleet registration. No static credentials anywhere. CI runs `terraform test` with mocked
 providers, tflint and **Trivy**, all without cloud credentials.
 
+### [🧱 databricks-llmops](https://github.com/MuhFawad1/databricks-llmops)
+[![CI](https://github.com/MuhFawad1/databricks-llmops/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/databricks-llmops/actions/workflows/ci.yml)
+
+A **reference LLMOps pipeline on Databricks**: a traced support agent (**MLflow 3**) with
+guardrails and citations, an **MLflow GenAI evaluation gate** on the exact model that gets
+registered, **Unity Catalog** aliases, **AI Gateway** serving and a daily monitor, deployed with
+**Asset Bundles**. Runs on Databricks Free Edition; the first live run is still to come.
+
 ---
 
 ## ⚡ Recent activity

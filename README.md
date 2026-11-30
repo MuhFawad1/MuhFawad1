@@ -20,6 +20,9 @@ of the design, not an afterthought. Most recently I've done this in banking and 
 every release has to pass **SOX, GLBA, FFIEC, SOC 2 and PCI DSS** controls. I've also been
 technical lead for an MLOps group and mentored engineers along the way.
 
+Most of my professional work since 2013 lives in private enterprise repositories. The projects
+below are public reference implementations of the platforms I build at work.
+
 > **Focus:** AI agents & MCP · LLMOps & evals · LLM serving (vLLM, KServe, Triton) · MLOps platforms · Platform engineering · FinOps & GPU cost · SRE & SLOs · DevSecOps · multi-cloud
 
 ---

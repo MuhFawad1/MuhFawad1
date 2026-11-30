@@ -166,7 +166,9 @@ providers, tflint and **Trivy**, all without cloud credentials.
 A **reference LLMOps pipeline on Databricks**: a traced support agent (**MLflow 3**) with
 guardrails and citations, an **MLflow GenAI evaluation gate** on the exact model that gets
 registered, **Unity Catalog** aliases, **AI Gateway** serving and a daily monitor, deployed with
-**Asset Bundles**. Runs on Databricks Free Edition; the first live run is still to come.
+**Asset Bundles**. Its golden set is published as a
+[Hugging Face dataset](https://huggingface.co/datasets/MuhFawad1/harbor-bank-agent-evals).
+Runs on Databricks Free Edition; the first live run is still to come.
 
 ### [🔎 multicloud-rag](https://github.com/MuhFawad1/multicloud-rag)
 [![CI](https://github.com/MuhFawad1/multicloud-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/multicloud-rag/actions/workflows/ci.yml)
@@ -288,4 +290,5 @@ llm-gateway, every change is **gated by agent-eval-harness**, and requests carry
 
 Happy to talk about platform engineering, MLOps and AI infrastructure. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/muhfawad1) or
 [email](mailto:muhfawad17@gmail.com). More about my work at
-[fawad.cloud](https://fawad.cloud).
+[fawad.cloud](https://fawad.cloud), and my eval datasets are on
+[Hugging Face](https://huggingface.co/MuhFawad1).

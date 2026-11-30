@@ -162,13 +162,14 @@ providers, tflint and **Trivy**, all without cloud credentials.
 
 ### [🧱 databricks-llmops](https://github.com/MuhFawad1/databricks-llmops)
 [![CI](https://github.com/MuhFawad1/databricks-llmops/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/databricks-llmops/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/MuhFawad1/databricks-llmops)](https://github.com/MuhFawad1/databricks-llmops/releases)
 
 A **reference LLMOps pipeline on Databricks**: a traced support agent (**MLflow 3**) with
 guardrails and citations, an **MLflow GenAI evaluation gate** on the exact model that gets
 registered, **Unity Catalog** aliases, **AI Gateway** serving and a daily monitor, deployed with
-**Asset Bundles**. Its golden set is published as a
+**Asset Bundles**. **Verified end to end on Databricks Free Edition**: the gate passed on
+Llama 3.3 70B and tear-down left nothing behind. The golden set is published as a
 [Hugging Face dataset](https://huggingface.co/datasets/MuhFawad1/harbor-bank-agent-evals).
-Runs on Databricks Free Edition; the first live run is still to come.
 
 ### [🔎 multicloud-rag](https://github.com/MuhFawad1/multicloud-rag)
 [![CI](https://github.com/MuhFawad1/multicloud-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/multicloud-rag/actions/workflows/ci.yml)
@@ -178,6 +179,15 @@ Runs on Databricks Free Edition; the first live run is still to come.
 Engine** and **Databricks Vector Search** behind one interface. Generation goes through
 llm-gateway, every change is **gated by agent-eval-harness**, and requests carry
 **OpenTelemetry GenAI** traces, with Terraform per cloud. Live runs on each cloud are still to come.
+
+### [🧰 mcp-platform-tools](https://github.com/MuhFawad1/mcp-platform-tools)
+[![CI](https://github.com/MuhFawad1/mcp-platform-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/mcp-platform-tools/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/MuhFawad1/mcp-platform-tools)](https://github.com/MuhFawad1/mcp-platform-tools/releases)
+
+A **governed, read-only MCP server** (TypeScript) that platform teams can hand to AI agents:
+deployment and **Argo canary** status, **SLO error budgets** and **LLM spend per team**, behind
+**OAuth 2.1** scopes, allowlists, rate limits and an audit log. CI runs it end to end against
+llm-gateway, Prometheus and a kind cluster.
 
 ---
 
@@ -251,6 +261,7 @@ llm-gateway, every change is **gated by agent-eval-harness**, and requests carry
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://muhfawad1.github.io"><img src="assets/btn-website.svg" alt="Website: muhfawad1.github.io" height="54" /></a>&nbsp;
+  <a href="https://fawad.cloud"><img src="assets/btn-website.svg" alt="Website: fawad.cloud" height="54" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/muhfawad1"><img src="assets/btn-linkedin.svg" alt="LinkedIn: in/muhfawad1" height="54" /></a>&nbsp;
   <a href="mailto:muhfawad17@gmail.com"><img src="assets/btn-email.svg" alt="Email: muhfawad17@gmail.com" height="54" /></a>
 </p>
@@ -279,4 +279,4 @@ registered, **Unity Catalog** aliases, **AI Gateway** serving and a daily monito
 
 Happy to talk about platform engineering, MLOps and AI infrastructure. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/muhfawad1) or
 [email](mailto:muhfawad17@gmail.com). More about my work at
-[muhfawad1.github.io](https://muhfawad1.github.io).
+[fawad.cloud](https://fawad.cloud).

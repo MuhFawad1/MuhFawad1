@@ -126,7 +126,7 @@ Works with Claude (API, Bedrock, Vertex AI) and Azure OpenAI or any OpenAI-compa
 ### [🔀 llm-gateway](https://github.com/MuhFawad1/llm-gateway)
 [![CI](https://github.com/MuhFawad1/llm-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/llm-gateway/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/MuhFawad1/llm-gateway)](https://github.com/MuhFawad1/llm-gateway/releases)
-[![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/llm-gateway)](https://artifacthub.io/packages/search?repo=llm-gateway)
+[![Artifact Hub](https://img.shields.io/badge/Artifact%20Hub-llm--gateway-2D4857?labelColor=417598&logo=artifacthub&logoColor=white)](https://artifacthub.io/packages/helm/helm-charts1/llm-gateway)
 
 An **OpenAI-compatible LLM gateway in Go**. One endpoint in front of Claude (Claude API, Bedrock,
 Vertex AI), Azure OpenAI and vLLM, with **cross-cloud fallback**, circuit breakers, per-team rate

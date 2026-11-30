@@ -206,13 +206,14 @@ failing model sends payments to review, never to approve. The model is trained o
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged [MuhFawad1/llm-gateway#9](https://github.com/MuhFawad1/llm-gateway/pull/9): Add per-team request size and max_tokens limits
-2. 🎉 Merged [MuhFawad1/llm-gateway#8](https://github.com/MuhFawad1/llm-gateway/pull/8): Keep serving for a few seconds after termination starts
-3. 🎉 Merged [MuhFawad1/llm-gateway#7](https://github.com/MuhFawad1/llm-gateway/pull/7): Give each gateway config its own immutable ConfigMap
-4. 🎉 Merged [MuhFawad1/agent-eval-harness#10](https://github.com/MuhFawad1/agent-eval-harness/pull/10): Report pass^k next to pass rate, with an optional suite gate
-5. 🚀 Released [MuhFawad1/monitoring-observability-stack v0.1.0](https://github.com/MuhFawad1/monitoring-observability-stack/releases/tag/v0.1.0)
-6. 🎉 Merged [MuhFawad1/monitoring-observability-stack#1](https://github.com/MuhFawad1/monitoring-observability-stack/pull/1): Turn the repo into SLOs as code
-7. 💬 Commented on [external-secrets/external-secrets#7367](https://github.com/external-secrets/external-secrets/issues/7367): Cert Controller writes Errors into GCP Error Reporting
+1. 🎉 Merged [MuhFawad1/llm-gateway#13](https://github.com/MuhFawad1/llm-gateway/pull/13): Artifact Hub: Verified Publisher metadata and badge
+2. 🎉 Merged [MuhFawad1/monitoring-observability-stack#9](https://github.com/MuhFawad1/monitoring-observability-stack/pull/9): README: PyPI badge
+3. 🎉 Merged [MuhFawad1/agent-eval-harness#13](https://github.com/MuhFawad1/agent-eval-harness/pull/13): README: PyPI badge
+4. 🎉 Merged [MuhFawad1/monitoring-observability-stack#8](https://github.com/MuhFawad1/monitoring-observability-stack/pull/8): Publish slo-toolkit to PyPI with trusted publishing
+5. 🎉 Merged [MuhFawad1/agent-eval-harness#12](https://github.com/MuhFawad1/agent-eval-harness/pull/12): Publish to PyPI as agent-eval-gate with trusted publishing
+6. 🎉 Merged [MuhFawad1/llm-gateway#12](https://github.com/MuhFawad1/llm-gateway/pull/12): Log cosign in to GHCR before it signs the chart
+7. 🎉 Merged [MuhFawad1/llm-gateway#11](https://github.com/MuhFawad1/llm-gateway/pull/11): Publish the Helm chart to GHCR as a signed OCI artifact
+8. 🚀 Released [MuhFawad1/databricks-llmops v0.1.0](https://github.com/MuhFawad1/databricks-llmops/releases/tag/v0.1.0)
 <!--END_SECTION:activity-->
 
 ---

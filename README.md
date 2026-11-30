@@ -189,6 +189,15 @@ deployment and **Argo canary** status, **SLO error budgets** and **LLM spend per
 **OAuth 2.1** scopes, allowlists, rate limits and an audit log. CI runs it end to end against
 llm-gateway, Prometheus and a kind cluster.
 
+### [💳 fraud-scoring-stream](https://github.com/MuhFawad1/fraud-scoring-stream)
+[![CI](https://github.com/MuhFawad1/fraud-scoring-stream/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/fraud-scoring-stream/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/MuhFawad1/fraud-scoring-stream)](https://github.com/MuhFawad1/fraud-scoring-stream/releases)
+
+**Real-time card fraud scoring in Java**: **Kafka Streams** with exactly-once processing and
+per-card 24-hour state, and **ONNX Runtime** scoring in process at about 0.02 ms p99.
+**Parity tests** prove the Java service reproduces training's features and scores, and a
+failing model sends payments to review, never to approve. The model is trained on synthetic data.
+
 ---
 
 ## ⚡ Recent activity

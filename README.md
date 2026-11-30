@@ -115,6 +115,7 @@ monitoring that triggers retraining. One set of manifests deploys to **EKS, AKS 
 ### [🧪 agent-eval-harness](https://github.com/MuhFawad1/agent-eval-harness)
 [![CI](https://github.com/MuhFawad1/agent-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/agent-eval-harness/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/MuhFawad1/agent-eval-harness)](https://github.com/MuhFawad1/agent-eval-harness/releases)
+[![PyPI](https://img.shields.io/pypi/v/agent-eval-gate)](https://pypi.org/project/agent-eval-gate/)
 
 **Regression tests for AI agents**, run as a reusable GitHub Action. YAML scenarios assert
 which tools an agent must and must not call, with approval-before-payment, prompt-injection and
@@ -134,6 +135,7 @@ checks that fallback works, and govulncheck gates every build.
 
 ### [📟 monitoring-observability-stack](https://github.com/MuhFawad1/monitoring-observability-stack)
 [![CI](https://github.com/MuhFawad1/monitoring-observability-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/monitoring-observability-stack/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/slo-toolkit)](https://pypi.org/project/slo-toolkit/)
 
 **SLOs as code.** YAML specs generate Prometheus recording rules, error-budget metrics,
 **multi-window, multi-burn-rate alerts** (page and ticket) and Grafana dashboards. The alerts

@@ -168,6 +168,15 @@ guardrails and citations, an **MLflow GenAI evaluation gate** on the exact model
 registered, **Unity Catalog** aliases, **AI Gateway** serving and a daily monitor, deployed with
 **Asset Bundles**. Runs on Databricks Free Edition; the first live run is still to come.
 
+### [🔎 multicloud-rag](https://github.com/MuhFawad1/multicloud-rag)
+[![CI](https://github.com/MuhFawad1/multicloud-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhFawad1/multicloud-rag/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/MuhFawad1/multicloud-rag)](https://github.com/MuhFawad1/multicloud-rag/releases)
+
+**One RAG service, three clouds**: **Bedrock Knowledge Bases** (S3 Vectors), **Vertex AI RAG
+Engine** and **Databricks Vector Search** behind one interface. Generation goes through
+llm-gateway, every change is **gated by agent-eval-harness**, and requests carry
+**OpenTelemetry GenAI** traces, with Terraform per cloud. Live runs on each cloud are still to come.
+
 ---
 
 ## ⚡ Recent activity

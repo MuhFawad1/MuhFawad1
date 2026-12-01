@@ -202,7 +202,8 @@ llm-gateway, Prometheus and a kind cluster.
 **Real-time card fraud scoring in Java**: **Kafka Streams** with exactly-once processing and
 per-card 24-hour state, and **ONNX Runtime** scoring in process at about 0.02 ms p99.
 **Parity tests** prove the Java service reproduces training's features and scores, and a
-failing model sends payments to review, never to approve. The model is trained on synthetic data.
+failing model sends payments to review, never to approve. The model is trained on synthetic data
+and published on [Hugging Face](https://huggingface.co/MuhFawad1/fraud-scoring-model) with its parity fixture.
 
 ---
 

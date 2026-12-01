@@ -209,14 +209,14 @@ failing model sends payments to review, never to approve. The model is trained o
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged [MuhFawad1/llm-gateway#13](https://github.com/MuhFawad1/llm-gateway/pull/13): Artifact Hub: Verified Publisher metadata and badge
-2. 🎉 Merged [MuhFawad1/monitoring-observability-stack#9](https://github.com/MuhFawad1/monitoring-observability-stack/pull/9): README: PyPI badge
-3. 🎉 Merged [MuhFawad1/agent-eval-harness#13](https://github.com/MuhFawad1/agent-eval-harness/pull/13): README: PyPI badge
-4. 🎉 Merged [MuhFawad1/monitoring-observability-stack#8](https://github.com/MuhFawad1/monitoring-observability-stack/pull/8): Publish slo-toolkit to PyPI with trusted publishing
-5. 🎉 Merged [MuhFawad1/agent-eval-harness#12](https://github.com/MuhFawad1/agent-eval-harness/pull/12): Publish to PyPI as agent-eval-gate with trusted publishing
-6. 🎉 Merged [MuhFawad1/llm-gateway#12](https://github.com/MuhFawad1/llm-gateway/pull/12): Log cosign in to GHCR before it signs the chart
-7. 🎉 Merged [MuhFawad1/llm-gateway#11](https://github.com/MuhFawad1/llm-gateway/pull/11): Publish the Helm chart to GHCR as a signed OCI artifact
-8. 🚀 Released [MuhFawad1/databricks-llmops v0.1.0](https://github.com/MuhFawad1/databricks-llmops/releases/tag/v0.1.0)
+1. 🎉 Merged [MuhFawad1/llm-gateway#14](https://github.com/MuhFawad1/llm-gateway/pull/14): Fix the Artifact Hub badge link
+2. 🎉 Merged [MuhFawad1/fraud-scoring-stream#8](https://github.com/MuhFawad1/fraud-scoring-stream/pull/8): Pin snappy-java to 1.1.10.12 to fix three CVEs from kafka-clients
+3. 🎉 Merged [MuhFawad1/llm-gateway#13](https://github.com/MuhFawad1/llm-gateway/pull/13): Artifact Hub: Verified Publisher metadata and badge
+4. 🎉 Merged [MuhFawad1/monitoring-observability-stack#9](https://github.com/MuhFawad1/monitoring-observability-stack/pull/9): README: PyPI badge
+5. 🎉 Merged [MuhFawad1/agent-eval-harness#13](https://github.com/MuhFawad1/agent-eval-harness/pull/13): README: PyPI badge
+6. 🎉 Merged [MuhFawad1/monitoring-observability-stack#8](https://github.com/MuhFawad1/monitoring-observability-stack/pull/8): Publish slo-toolkit to PyPI with trusted publishing
+7. 🎉 Merged [MuhFawad1/agent-eval-harness#12](https://github.com/MuhFawad1/agent-eval-harness/pull/12): Publish to PyPI as agent-eval-gate with trusted publishing
+8. 🎉 Merged [MuhFawad1/llm-gateway#12](https://github.com/MuhFawad1/llm-gateway/pull/12): Log cosign in to GHCR before it signs the chart
 <!--END_SECTION:activity-->
 
 ---

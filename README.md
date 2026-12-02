@@ -210,14 +210,14 @@ and published on [Hugging Face](https://huggingface.co/MuhFawad1/fraud-scoring-m
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged [MuhFawad1/llm-gateway#14](https://github.com/MuhFawad1/llm-gateway/pull/14): Fix the Artifact Hub badge link
-2. 🎉 Merged [MuhFawad1/fraud-scoring-stream#8](https://github.com/MuhFawad1/fraud-scoring-stream/pull/8): Pin snappy-java to 1.1.10.12 to fix three CVEs from kafka-clients
-3. 🎉 Merged [MuhFawad1/llm-gateway#13](https://github.com/MuhFawad1/llm-gateway/pull/13): Artifact Hub: Verified Publisher metadata and badge
-4. 🎉 Merged [MuhFawad1/monitoring-observability-stack#9](https://github.com/MuhFawad1/monitoring-observability-stack/pull/9): README: PyPI badge
-5. 🎉 Merged [MuhFawad1/agent-eval-harness#13](https://github.com/MuhFawad1/agent-eval-harness/pull/13): README: PyPI badge
-6. 🎉 Merged [MuhFawad1/monitoring-observability-stack#8](https://github.com/MuhFawad1/monitoring-observability-stack/pull/8): Publish slo-toolkit to PyPI with trusted publishing
-7. 🎉 Merged [MuhFawad1/agent-eval-harness#12](https://github.com/MuhFawad1/agent-eval-harness/pull/12): Publish to PyPI as agent-eval-gate with trusted publishing
-8. 🎉 Merged [MuhFawad1/llm-gateway#12](https://github.com/MuhFawad1/llm-gateway/pull/12): Log cosign in to GHCR before it signs the chart
+1. 🎉 Merged [MuhFawad1/fraud-scoring-stream#10](https://github.com/MuhFawad1/fraud-scoring-stream/pull/10): Link the model on Hugging Face
+2. 🎉 Merged [MuhFawad1/llm-gateway#14](https://github.com/MuhFawad1/llm-gateway/pull/14): Fix the Artifact Hub badge link
+3. 🎉 Merged [MuhFawad1/fraud-scoring-stream#8](https://github.com/MuhFawad1/fraud-scoring-stream/pull/8): Pin snappy-java to 1.1.10.12 to fix three CVEs from kafka-clients
+4. 🎉 Merged [MuhFawad1/llm-gateway#13](https://github.com/MuhFawad1/llm-gateway/pull/13): Artifact Hub: Verified Publisher metadata and badge
+5. 🎉 Merged [MuhFawad1/monitoring-observability-stack#9](https://github.com/MuhFawad1/monitoring-observability-stack/pull/9): README: PyPI badge
+6. 🎉 Merged [MuhFawad1/agent-eval-harness#13](https://github.com/MuhFawad1/agent-eval-harness/pull/13): README: PyPI badge
+7. 🎉 Merged [MuhFawad1/monitoring-observability-stack#8](https://github.com/MuhFawad1/monitoring-observability-stack/pull/8): Publish slo-toolkit to PyPI with trusted publishing
+8. 🎉 Merged [MuhFawad1/agent-eval-harness#12](https://github.com/MuhFawad1/agent-eval-harness/pull/12): Publish to PyPI as agent-eval-gate with trusted publishing
 <!--END_SECTION:activity-->
 
 ---

@@ -210,14 +210,14 @@ and published on [Hugging Face](https://huggingface.co/MuhFawad1/fraud-scoring-m
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged [MuhFawad1/llm-gateway#16](https://github.com/MuhFawad1/llm-gateway/pull/16): Time-to-first-token metric for streamed requests
-2. 🎉 Merged [MuhFawad1/llm-gateway#15](https://github.com/MuhFawad1/llm-gateway/pull/15): Pin Docker base images by digest
-3. 🎉 Merged [MuhFawad1/multicloud-rag#10](https://github.com/MuhFawad1/multicloud-rag/pull/10): Pin Docker base images by digest
-4. 🎉 Merged [MuhFawad1/mlops-platform#9](https://github.com/MuhFawad1/mlops-platform/pull/9): Pin Docker base images by digest
-5. 💬 Commented on [terraform-aws-modules/terraform-aws-eks#3772](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/3772): Upgrade our EKS cluster from 1.35 to 1.37
-6. 🔀 Opened [MuhFawad1/mcp-platform-tools#9](https://github.com/MuhFawad1/mcp-platform-tools/pull/9): Publish to npm with provenance and list the server in the MCP Registry
-7. 🎉 Merged [MuhFawad1/fraud-scoring-stream#10](https://github.com/MuhFawad1/fraud-scoring-stream/pull/10): Link the model on Hugging Face
-8. 🎉 Merged [MuhFawad1/llm-gateway#14](https://github.com/MuhFawad1/llm-gateway/pull/14): Fix the Artifact Hub badge link
+1. 🎉 Merged [MuhFawad1/mcp-platform-tools#11](https://github.com/MuhFawad1/mcp-platform-tools/pull/11): Update the runtime image for the OpenSSL fixes, and pin the build image
+2. 🎉 Merged [MuhFawad1/llm-gateway#16](https://github.com/MuhFawad1/llm-gateway/pull/16): Time-to-first-token metric for streamed requests
+3. 🎉 Merged [MuhFawad1/llm-gateway#15](https://github.com/MuhFawad1/llm-gateway/pull/15): Pin Docker base images by digest
+4. 🎉 Merged [MuhFawad1/multicloud-rag#10](https://github.com/MuhFawad1/multicloud-rag/pull/10): Pin Docker base images by digest
+5. 🎉 Merged [MuhFawad1/mlops-platform#9](https://github.com/MuhFawad1/mlops-platform/pull/9): Pin Docker base images by digest
+6. 💬 Commented on [terraform-aws-modules/terraform-aws-eks#3772](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/3772): Upgrade our EKS cluster from 1.35 to 1.37
+7. 🔀 Opened [MuhFawad1/mcp-platform-tools#9](https://github.com/MuhFawad1/mcp-platform-tools/pull/9): Publish to npm with provenance and list the server in the MCP Registry
+8. 🎉 Merged [MuhFawad1/fraud-scoring-stream#10](https://github.com/MuhFawad1/fraud-scoring-stream/pull/10): Link the model on Hugging Face
 <!--END_SECTION:activity-->
 
 ---
